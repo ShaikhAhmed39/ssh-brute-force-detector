@@ -1,0 +1,5 @@
+ip,failed_logins,max_in_window,usernames_tried,first_seen,last_seen,status,login_after_failures
+203.0.113.45,12,12,5,10:15:01,10:15:34,BRUTE FORCE,YES
+198.51.100.23,6,1,5,11:05:44,14:52:15,SLOW ATTACK,no
+192.0.2.77,6,6,1,15:10:09,15:11:04,BRUTE FORCE,no
+10.0.0.8,1,1,1,09:45:30,09:45:30,ok,no
